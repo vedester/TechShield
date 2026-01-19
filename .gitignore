@@ -1,0 +1,21 @@
+# System
+.DS_Store
+
+# Secrets (NEVER UPLOAD THESE)
+.env
+.env.local
+*.sqlite3
+
+# Python / Django (Backend)
+venv/
+__pycache__/
+*.pyc
+backend/staticfiles/
+backend/media/
+
+# Node / Next.js (Frontend)
+node_modules/
+.next/
+out/
+build/
+npm-debug.log
